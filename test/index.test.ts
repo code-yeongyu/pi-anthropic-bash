@@ -1,4 +1,5 @@
 import { afterEach, describe, expect, it } from "vitest";
+
 import { ANTHROPIC_BASH_SECTION, addAnthropicBashToPayload, isAnthropicBashEnabled } from "../src/index.js";
 
 const ANTHROPIC_BASH_ENV = "PI_ANTHROPIC_BASH";

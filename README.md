@@ -45,15 +45,16 @@ After installation, restart pi or run `/reload` inside an interactive session.
 
 ## Development
 
+Use Bun 1.5.0 for the full check, including the built-in linter and formatter.
+
 ```bash
-bun install
+bun install --frozen-lockfile
 bun run test
-bun run typecheck
 bun run check
 pi -e ./src/index.ts
 ```
 
-The test suite uses vitest. TypeScript is strict, Node-only, and uses ESM imports with `.js` suffixes. npm consumers can use `npm ci` and `npm test`.
+The test suite uses Vitest. TypeScript is strict, Node-only, and uses ESM imports with `.js` suffixes. npm consumers can run `npm ci`, `npm run typecheck`, and `npm test` without Bun.
 
 ## Origin
 
