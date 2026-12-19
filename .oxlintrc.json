@@ -1,15 +1,130 @@
 {
-	"plugins": [
-		"typescript",
-		"unicorn",
-		"oxc"
-	],
+	"plugins": ["typescript", "unicorn", "oxc", "vitest", "import"],
 	"categories": {
 		"correctness": "error"
 	},
 	"rules": {
+		"accessor-pairs": "error",
+		"array-callback-return": "error",
+		"curly": "error",
+		"default-param-last": "error",
+		"dot-notation": "error",
+		"eqeqeq": [
+			"error",
+			"always",
+			{
+				"null": "ignore"
+			}
+		],
+		"import/enforce-node-protocol-usage": "off",
+		"import/no-duplicates": "error",
+		"no-case-declarations": "error",
+		"no-constructor-return": "error",
+		"no-control-regex": "off",
+		"no-else-return": "error",
+		"no-empty": "error",
+		"no-extend-native": "error",
+		"no-extra-bind": "error",
+		"no-extra-label": "error",
+		"no-fallthrough": "error",
+		"no-inner-declarations": "error",
+		"no-label-var": "error",
+		"no-labels": [
+			"error",
+			{
+				"allowLoop": true,
+				"allowSwitch": true
+			}
+		],
+		"no-lone-blocks": "error",
+		"no-new-object": "error",
+		"no-new-wrappers": "error",
+		"no-param-reassign": "error",
+		"no-prototype-builtins": "error",
+		"no-redeclare": "error",
+		"no-regex-spaces": "error",
+		"no-restricted-syntax": [
+			"error",
+			{
+				"selector": "AssignmentExpression:not(ExpressionStatement > AssignmentExpression):not(ForStatement > AssignmentExpression)",
+				"message": "Do not assign inside an expression."
+			},
+			{
+				"selector": "VariableDeclarator[init=null]:not([id.typeAnnotation]):not(ForOfStatement > VariableDeclaration > VariableDeclarator):not(ForInStatement > VariableDeclaration > VariableDeclarator)",
+				"message": "Give uninitialized variables an explicit type."
+			}
+		],
+		"no-self-compare": "error",
+		"no-sequences": [
+			"error",
+			{
+				"allowInParentheses": false
+			}
+		],
+		"no-unexpected-multiline": "error",
+		"no-unneeded-ternary": "error",
+		"no-unused-vars": [
+			"error",
+			{
+				"args": "all",
+				"argsIgnorePattern": "^_"
+			}
+		],
+		"no-useless-computed-key": "error",
+		"no-useless-concat": "error",
+		"no-useless-constructor": "error",
+		"no-var": "error",
+		"one-var": ["error", "never"],
+		"oxc/misrefactored-assign-op": "error",
+		"oxc/no-accumulating-spread": "error",
+		"oxc/no-const-enum": "error",
+		"prefer-arrow-callback": "error",
 		"prefer-const": "error",
+		"prefer-exponentiation-operator": "error",
+		"prefer-numeric-literals": "error",
+		"prefer-regex-literals": "error",
+		"prefer-rest-params": "error",
+		"prefer-template": "error",
+		"typescript/ban-ts-comment": [
+			"error",
+			{
+				"ts-expect-error": true
+			}
+		],
+		"typescript/consistent-type-exports": "error",
+		"typescript/consistent-type-imports": "error",
+		"typescript/no-empty-interface": "off",
+		"typescript/no-empty-object-type": [
+			"error",
+			{
+				"allowInterfaces": "always"
+			}
+		],
 		"typescript/no-explicit-any": "error",
-		"typescript/no-non-null-assertion": "off"
-	}
+		"typescript/no-extraneous-class": "error",
+		"typescript/no-import-type-side-effects": "error",
+		"typescript/no-inferrable-types": "error",
+		"typescript/no-invalid-void-type": "error",
+		"typescript/no-misused-promises": "error",
+		"typescript/no-namespace": "error",
+		"typescript/no-non-null-assertion": "off",
+		"typescript/no-unnecessary-template-expression": "error",
+		"typescript/no-unnecessary-type-arguments": "error",
+		"typescript/no-unnecessary-type-constraint": "error",
+		"typescript/no-unsafe-enum-comparison": "error",
+		"typescript/no-unsafe-function-type": "error",
+		"typescript/prefer-enum-initializers": "error",
+		"typescript/prefer-for-of": "error",
+		"typescript/prefer-literal-enum-member": "error",
+		"typescript/prefer-optional-chain": "error",
+		"unicorn/new-for-builtins": "error",
+		"unicorn/no-array-for-each": "error",
+		"unicorn/no-instanceof-array": "error",
+		"unicorn/no-useless-switch-case": "error",
+		"unicorn/prefer-array-flat-map": "error",
+		"unicorn/prefer-date-now": "error",
+		"unicorn/prefer-node-protocol": "off",
+		"unicorn/prefer-number-properties": "error"
+	},
+	"ignorePatterns": ["**/node_modules/**", "**/dist/**"]
 }
