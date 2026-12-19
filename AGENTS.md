@@ -7,7 +7,7 @@ Anthropic native bash tool policy extension for the pi coding agent.
 - `bun install` - install dependencies (preferred for development)
 - `npm install` / `npm ci` - install dependencies as an npm consumer
 - `bun run test` / `npm test` - run vitest tests
-- `bun run typecheck` / `npm run typecheck` - run tsgo with strict TypeScript settings
+- `bun run typecheck` / `npm run typecheck` - run tsc with strict TypeScript settings
 - `bun run check` / `npm run check` - run typecheck and Biome
 
 ## Conventions
